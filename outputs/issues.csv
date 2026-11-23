@@ -1,77 +1,77 @@
 ﻿farmer_id,county,enumerator_id,check_id,severity,message
-FRM-00006,Kakamega,,required_fields_missing,error,missing required field(s): enumerator_id
-FRM-00024,Bungoma,ENUM-BGM-02,required_fields_missing,error,missing required field(s): crop
-FRM-00040,Bungoma,ENUM-BGM-02,required_fields_missing,error,"missing required field(s): latitude, longitude"
-FRM-00099,Meru,ENUM-MRU-03,required_fields_missing,error,missing required field(s): phone
-FRM-00266,Bungoma,ENUM-BGM-03,required_fields_missing,error,missing required field(s): national_id
-FRM-00269,,ENUM-KKG-02,required_fields_missing,error,missing required field(s): county
-FRM-00387,Uasin Gishu,ENUM-UGS-01,required_fields_missing,error,missing required field(s): registration_date
-FRM-00458,Nakuru,ENUM-NKR-02,required_fields_missing,error,missing required field(s): farmer_name
-FRM-00011,Meru,ENUM-MRU-02,duplicate_registration,error,same national_id (18115654) as FRM-00154; same phone (0708869141) as FRM-00154
-FRM-00133,Meru,ENUM-MRU-01,duplicate_registration,error,same national_id (87681951) as FRM-00318; same phone (0750957489) as FRM-00318
-FRM-00154,Meru,ENUM-MRU-01,duplicate_registration,error,same national_id (18115654) as FRM-00011; same phone (0708869141) as FRM-00011
-FRM-00175,Kakamega,ENUM-KKG-03,duplicate_registration,error,same national_id (91725582) as FRM-00275; same phone (0764154738) as FRM-00275
-FRM-00198,Nakuru,ENUM-NKR-03,duplicate_registration,error,same national_id (63394132) as FRM-00202; same phone (0787943435) as FRM-00202
-FRM-00202,Nakuru,ENUM-NKR-01,duplicate_registration,error,same national_id (63394132) as FRM-00198; same phone (0787943435) as FRM-00198
-FRM-00275,Kakamega,ENUM-KKG-01,duplicate_registration,error,same national_id (91725582) as FRM-00175; same phone (0764154738) as FRM-00175
-FRM-00284,Meru,ENUM-MRU-02,duplicate_registration,error,same national_id (19152697) as FRM-00460; same phone (0723393290) as FRM-00460
-FRM-00318,Meru,ENUM-MRU-02,duplicate_registration,error,same national_id (87681951) as FRM-00133; same phone (0750957489) as FRM-00133
-FRM-00323,Uasin Gishu,ENUM-UGS-03,duplicate_registration,error,same national_id (37677949) as FRM-00398; same phone (0740018028) as FRM-00398
-FRM-00398,Uasin Gishu,ENUM-UGS-02,duplicate_registration,error,same national_id (37677949) as FRM-00323; same phone (0740018028) as FRM-00323
-FRM-00460,Meru,ENUM-MRU-02,duplicate_registration,error,same national_id (19152697) as FRM-00284; same phone (0723393290) as FRM-00284
-FRM-00128,Nakuru,ENUM-NKR-03,future_registration_date,error,registration date 2027-11-16 is after the export date 2026-06-30
-FRM-00359,Kakamega,ENUM-KKG-03,future_registration_date,error,registration date 2062-04-07 is after the export date 2026-06-30
-FRM-00497,Nakuru,ENUM-NKR-01,future_registration_date,error,registration date 2062-05-09 is after the export date 2026-06-30
-FRM-00518,Meru,ENUM-MRU-03,future_registration_date,error,registration date 2027-11-18 is after the export date 2026-06-30
-FRM-00549,Nakuru,ENUM-NKR-01,future_registration_date,error,registration date 2062-05-18 is after the export date 2026-06-30
-FRM-00157,Kakamega,ENUM-KKG-01,gps_invalid,error,"GPS is outside Kenya; latitude and longitude look swapped (lat 34.439348, lon 0.3328426)"
-FRM-00212,Uasin Gishu,ENUM-UGS-03,gps_invalid,error,"GPS is outside Kenya; latitude and longitude look swapped (lat 35.2115472, lon 0.3807519)"
-FRM-00264,Bungoma,ENUM-BGM-02,gps_invalid,error,"GPS is outside Kenya; latitude and longitude look swapped (lat 34.9449628, lon 0.8404574)"
-FRM-00325,Bungoma,ENUM-BGM-01,gps_invalid,error,"GPS is 0,0 (no fix was captured) (lat 0.0, lon 0.0)"
-FRM-00353,Uasin Gishu,ENUM-UGS-02,gps_invalid,error,"GPS is 0,0 (no fix was captured) (lat 0.0, lon 0.0)"
-FRM-00357,Bungoma,ENUM-BGM-01,gps_invalid,error,"GPS is outside Kenya; latitude and longitude look swapped (lat 34.5060515, lon 0.9627632)"
-FRM-00382,Kakamega,ENUM-KKG-03,gps_invalid,error,"GPS is 0,0 (no fix was captured) (lat 0.0, lon 0.0)"
-FRM-00500,Kakamega,ENUM-KKG-03,gps_invalid,error,"GPS is 0,0 (no fix was captured) (lat 0.0, lon 0.0)"
-FRM-00049,Meru,ENUM-MRU-03,gps_outside_county,error,"GPS point is in Uasin Gishu, but the farmer is registered in Meru"
-FRM-00196,Meru,ENUM-MRU-03,gps_outside_county,error,"GPS point is in Nakuru, but the farmer is registered in Meru"
-FRM-00232,Meru,ENUM-MRU-03,gps_outside_county,error,"GPS point is in Nakuru, but the farmer is registered in Meru"
-FRM-00296,Bungoma,ENUM-BGM-03,gps_outside_county,error,"GPS point is in Kakamega, but the farmer is registered in Bungoma"
-FRM-00407,Nakuru,ENUM-NKR-01,gps_outside_county,error,"GPS point is in Kakamega, but the farmer is registered in Nakuru"
-FRM-00445,Uasin Gishu,ENUM-UGS-03,gps_outside_county,error,"GPS point is in Bungoma, but the farmer is registered in Uasin Gishu"
-FRM-00540,Nakuru,ENUM-NKR-02,gps_outside_county,error,"GPS point is in Meru, but the farmer is registered in Nakuru"
-FRM-00541,Bungoma,ENUM-BGM-01,gps_outside_county,error,"GPS point is in Uasin Gishu, but the farmer is registered in Bungoma"
-FRM-00056,Meru,ENUM-MRU-01,polygon_invalid,error,invalid polygon: Self-intersection[38.0490344446654 0.267156826292525]
-FRM-00112,Kakamega,ENUM-KKG-01,polygon_invalid,error,invalid polygon: Self-intersection[34.6989848012986 0.477719746465646]
-FRM-00377,Uasin Gishu,ENUM-UGS-02,polygon_invalid,error,invalid polygon: Self-intersection[35.2317926002198 0.506108782949676]
-FRM-00425,Uasin Gishu,ENUM-UGS-01,polygon_invalid,error,invalid polygon: Self-intersection[35.4340238487968 0.49304792908557]
-FRM-00444,Meru,ENUM-MRU-02,polygon_invalid,error,invalid polygon: Self-intersection[37.7690850687763 -0.0966510786519817]
-FRM-00561,Meru,ENUM-MRU-02,polygon_invalid,error,invalid polygon: Self-intersection[38.0237528276152 0.0535052928378434]
-FRM-00589,Meru,ENUM-MRU-02,polygon_invalid,error,invalid polygon: Self-intersection[37.6506763240378 -0.0647719401427279]
-FRM-00044,Nakuru,ENUM-NKR-03,farm_area_implausible,error,farm area 447.3 acres is above the plausible maximum of 20.0 acres
-FRM-00101,Nakuru,ENUM-NKR-02,farm_area_implausible,error,farm area 446.2 acres is above the plausible maximum of 20.0 acres
-FRM-00180,Bungoma,ENUM-BGM-03,farm_area_implausible,error,farm area 0.007 acres (28 sq m) is below the plausible minimum of 0.05 acres
-FRM-00185,Bungoma,ENUM-BGM-02,farm_area_implausible,error,farm area 0.004 acres (17 sq m) is below the plausible minimum of 0.05 acres
-FRM-00305,Meru,ENUM-MRU-01,farm_area_implausible,error,farm area 107.7 acres is above the plausible maximum of 20.0 acres
-FRM-00319,Kakamega,ENUM-KKG-02,farm_area_implausible,error,farm area 0.004 acres (17 sq m) is below the plausible minimum of 0.05 acres
-FRM-00450,Uasin Gishu,ENUM-UGS-02,farm_area_implausible,error,farm area 0.006 acres (25 sq m) is below the plausible minimum of 0.05 acres
-FRM-00586,Uasin Gishu,ENUM-UGS-02,farm_area_implausible,error,farm area 277.3 acres is above the plausible maximum of 20.0 acres
-FRM-00011,Meru,ENUM-MRU-02,farm_overlap,error,overlaps FRM-00154 by 73% of the smaller farm
-FRM-00068,Bungoma,ENUM-BGM-03,farm_overlap,error,overlaps FRM-00281 by 89% of the smaller farm
-FRM-00095,Kakamega,ENUM-KKG-02,farm_overlap,error,overlaps FRM-00333 by 73% of the smaller farm
-FRM-00102,Uasin Gishu,ENUM-UGS-01,farm_overlap,error,overlaps FRM-00472 by 85% of the smaller farm
-FRM-00133,Meru,ENUM-MRU-01,farm_overlap,error,overlaps FRM-00318 by 90% of the smaller farm
-FRM-00175,Kakamega,ENUM-KKG-03,farm_overlap,error,overlaps FRM-00275 by 93% of the smaller farm
-FRM-00198,Nakuru,ENUM-NKR-03,farm_overlap,error,overlaps FRM-00202 by 92% of the smaller farm
-FRM-00284,Meru,ENUM-MRU-02,farm_overlap,error,overlaps FRM-00460 by 83% of the smaller farm
-FRM-00323,Uasin Gishu,ENUM-UGS-03,farm_overlap,error,overlaps FRM-00398 by 90% of the smaller farm
-FRM-00339,Nakuru,ENUM-NKR-01,farm_overlap,error,overlaps FRM-00573 by 83% of the smaller farm
-FRM-00154,Meru,ENUM-MRU-01,farm_overlap,error,overlaps FRM-00011 by 73% of the smaller farm
-FRM-00281,Bungoma,ENUM-BGM-01,farm_overlap,error,overlaps FRM-00068 by 89% of the smaller farm
-FRM-00333,Kakamega,ENUM-KKG-01,farm_overlap,error,overlaps FRM-00095 by 73% of the smaller farm
-FRM-00472,Uasin Gishu,ENUM-UGS-03,farm_overlap,error,overlaps FRM-00102 by 85% of the smaller farm
-FRM-00318,Meru,ENUM-MRU-02,farm_overlap,error,overlaps FRM-00133 by 90% of the smaller farm
-FRM-00275,Kakamega,ENUM-KKG-01,farm_overlap,error,overlaps FRM-00175 by 93% of the smaller farm
-FRM-00202,Nakuru,ENUM-NKR-01,farm_overlap,error,overlaps FRM-00198 by 92% of the smaller farm
-FRM-00460,Meru,ENUM-MRU-02,farm_overlap,error,overlaps FRM-00284 by 83% of the smaller farm
-FRM-00398,Uasin Gishu,ENUM-UGS-02,farm_overlap,error,overlaps FRM-00323 by 90% of the smaller farm
-FRM-00573,Nakuru,ENUM-NKR-01,farm_overlap,error,overlaps FRM-00339 by 83% of the smaller farm
+FRM-00061,Meru,ENUM-MRU-01,required_fields_missing,error,"missing required field(s): latitude, longitude"
+FRM-00082,Meru,ENUM-MRU-03,required_fields_missing,error,missing required field(s): farmer_name
+FRM-00120,Meru,ENUM-MRU-01,required_fields_missing,error,missing required field(s): registration_date
+FRM-00173,Uasin Gishu,ENUM-UGS-03,required_fields_missing,error,missing required field(s): national_id
+FRM-00337,Meru,ENUM-MRU-03,required_fields_missing,error,missing required field(s): phone
+FRM-00405,Meru,ENUM-MRU-01,required_fields_missing,error,missing required field(s): crop
+FRM-00409,Kakamega,,required_fields_missing,error,missing required field(s): enumerator_id
+FRM-00447,,ENUM-UGS-03,required_fields_missing,error,missing required field(s): county
+FRM-00017,Bungoma,ENUM-BGM-01,duplicate_registration,error,same national_id (33696949) as FRM-00135; same phone (0761863097) as FRM-00135
+FRM-00078,Bungoma,ENUM-BGM-02,duplicate_registration,error,same national_id (56609400) as FRM-00516; same phone (0735483334) as FRM-00516
+FRM-00085,Kakamega,ENUM-KKG-01,duplicate_registration,error,same national_id (44445807) as FRM-00492; same phone (0730381141) as FRM-00492
+FRM-00102,Bungoma,ENUM-BGM-02,duplicate_registration,error,same national_id (74977432) as FRM-00367; same phone (0760718416) as FRM-00367
+FRM-00135,Bungoma,ENUM-BGM-01,duplicate_registration,error,same national_id (33696949) as FRM-00017; same phone (0761863097) as FRM-00017
+FRM-00367,Bungoma,ENUM-BGM-03,duplicate_registration,error,same national_id (74977432) as FRM-00102; same phone (0760718416) as FRM-00102
+FRM-00469,Nakuru,ENUM-NKR-03,duplicate_registration,error,same national_id (23754704) as FRM-00573; same phone (0715654186) as FRM-00573
+FRM-00492,Kakamega,ENUM-KKG-02,duplicate_registration,error,same national_id (44445807) as FRM-00085; same phone (0730381141) as FRM-00085
+FRM-00516,Bungoma,ENUM-BGM-01,duplicate_registration,error,same national_id (56609400) as FRM-00078; same phone (0735483334) as FRM-00078
+FRM-00538,Nakuru,ENUM-NKR-01,duplicate_registration,error,same national_id (52049708) as FRM-00546; same phone (0795182125) as FRM-00546
+FRM-00546,Nakuru,ENUM-NKR-01,duplicate_registration,error,same national_id (52049708) as FRM-00538; same phone (0795182125) as FRM-00538
+FRM-00573,Nakuru,ENUM-NKR-01,duplicate_registration,error,same national_id (23754704) as FRM-00469; same phone (0715654186) as FRM-00469
+FRM-00218,Kakamega,ENUM-KKG-03,future_registration_date,error,registration date 2027-12-05 is after the export date 2026-06-30
+FRM-00370,Bungoma,ENUM-BGM-02,future_registration_date,error,registration date 2062-04-13 is after the export date 2026-06-30
+FRM-00397,Uasin Gishu,ENUM-UGS-03,future_registration_date,error,registration date 2027-04-01 is after the export date 2026-06-30
+FRM-00425,Kakamega,ENUM-KKG-02,future_registration_date,error,registration date 2062-04-23 is after the export date 2026-06-30
+FRM-00477,Kakamega,ENUM-KKG-02,future_registration_date,error,registration date 2062-05-05 is after the export date 2026-06-30
+FRM-00047,Uasin Gishu,ENUM-UGS-01,gps_invalid,error,"GPS is outside Kenya; latitude and longitude look swapped (lat 35.4387884, lon 0.8030137)"
+FRM-00057,Nakuru,ENUM-NKR-02,gps_invalid,error,"GPS is outside Kenya; latitude and longitude look swapped (lat 36.3354974, lon -0.9363777)"
+FRM-00100,Nakuru,ENUM-NKR-01,gps_invalid,error,"GPS is 0,0 (no fix was captured) (lat 0.0, lon 0.0)"
+FRM-00131,Kakamega,ENUM-KKG-03,gps_invalid,error,"GPS is 0,0 (no fix was captured) (lat 0.0, lon 0.0)"
+FRM-00208,Bungoma,ENUM-BGM-02,gps_invalid,error,"GPS is 0,0 (no fix was captured) (lat 0.0, lon 0.0)"
+FRM-00217,Meru,ENUM-MRU-02,gps_invalid,error,"GPS is outside Kenya; latitude and longitude look swapped (lat 37.6736075, lon 0.1444566)"
+FRM-00251,Meru,ENUM-MRU-03,gps_invalid,error,"GPS is 0,0 (no fix was captured) (lat 0.0, lon 0.0)"
+FRM-00484,Kakamega,ENUM-KKG-02,gps_invalid,error,"GPS is outside Kenya; latitude and longitude look swapped (lat 34.5231048, lon 0.350519)"
+FRM-00211,Nakuru,ENUM-NKR-03,gps_outside_county,error,"GPS point is in Bungoma, but the farmer is registered in Nakuru"
+FRM-00313,Meru,ENUM-MRU-03,gps_outside_county,error,"GPS point is in Kakamega, but the farmer is registered in Meru"
+FRM-00378,Meru,ENUM-MRU-02,gps_outside_county,error,"GPS point is in Kakamega, but the farmer is registered in Meru"
+FRM-00394,Meru,ENUM-MRU-02,gps_outside_county,error,"GPS point is in Kakamega, but the farmer is registered in Meru"
+FRM-00414,Bungoma,ENUM-BGM-01,gps_outside_county,error,"GPS point is in Nakuru, but the farmer is registered in Bungoma"
+FRM-00443,Nakuru,ENUM-NKR-03,gps_outside_county,error,"GPS point is in Kakamega, but the farmer is registered in Nakuru"
+FRM-00496,Uasin Gishu,ENUM-UGS-01,gps_outside_county,error,"GPS point is in Meru, but the farmer is registered in Uasin Gishu"
+FRM-00528,Bungoma,ENUM-BGM-01,gps_outside_county,error,"GPS point is in Kakamega, but the farmer is registered in Bungoma"
+FRM-00216,Kakamega,ENUM-KKG-03,polygon_invalid,error,invalid polygon: Self-intersection[34.4277815355324 0.415646083354673]
+FRM-00226,Nakuru,ENUM-NKR-01,polygon_invalid,error,invalid polygon: Self-intersection[36.5718408582568 -1.0109970899301]
+FRM-00285,Kakamega,ENUM-KKG-01,polygon_invalid,error,invalid polygon: Self-intersection[34.6942994570424 0.300285167767505]
+FRM-00348,Bungoma,ENUM-BGM-01,polygon_invalid,error,invalid polygon: Self-intersection[34.5762354027856 0.897058000565685]
+FRM-00355,Kakamega,ENUM-KKG-03,polygon_invalid,error,invalid polygon: Self-intersection[34.9333637065406 0.336284472249205]
+FRM-00508,Kakamega,ENUM-KKG-03,polygon_invalid,error,invalid polygon: Self-intersection[34.6347975841876 0.370624223925439]
+FRM-00557,Meru,ENUM-MRU-03,polygon_invalid,error,invalid polygon: Self-intersection[37.8025266510892 -0.0294606105306266]
+FRM-00121,Uasin Gishu,ENUM-UGS-02,farm_area_implausible,error,farm area 257.9 acres is above the plausible maximum of 20.0 acres
+FRM-00182,Uasin Gishu,ENUM-UGS-02,farm_area_implausible,error,farm area 460.4 acres is above the plausible maximum of 20.0 acres
+FRM-00298,Kakamega,ENUM-KKG-03,farm_area_implausible,error,farm area 352.6 acres is above the plausible maximum of 20.0 acres
+FRM-00368,Uasin Gishu,ENUM-UGS-01,farm_area_implausible,error,farm area 0.009 acres (36 sq m) is below the plausible minimum of 0.05 acres
+FRM-00441,Nakuru,ENUM-NKR-01,farm_area_implausible,error,farm area 0.010 acres (39 sq m) is below the plausible minimum of 0.05 acres
+FRM-00514,Meru,ENUM-MRU-03,farm_area_implausible,error,farm area 208.2 acres is above the plausible maximum of 20.0 acres
+FRM-00568,Meru,ENUM-MRU-01,farm_area_implausible,error,farm area 0.007 acres (29 sq m) is below the plausible minimum of 0.05 acres
+FRM-00579,Nakuru,ENUM-NKR-03,farm_area_implausible,error,farm area 0.005 acres (22 sq m) is below the plausible minimum of 0.05 acres
+FRM-00017,Bungoma,ENUM-BGM-01,farm_overlap,error,overlaps FRM-00135 by 88% of the smaller farm
+FRM-00059,Uasin Gishu,ENUM-UGS-01,farm_overlap,error,overlaps FRM-00286 by 92% of the smaller farm
+FRM-00078,Bungoma,ENUM-BGM-02,farm_overlap,error,overlaps FRM-00516 by 86% of the smaller farm
+FRM-00085,Kakamega,ENUM-KKG-01,farm_overlap,error,overlaps FRM-00492 by 61% of the smaller farm
+FRM-00102,Bungoma,ENUM-BGM-02,farm_overlap,error,overlaps FRM-00367 by 87% of the smaller farm
+FRM-00225,Nakuru,ENUM-NKR-03,farm_overlap,error,overlaps FRM-00356 by 57% of the smaller farm
+FRM-00312,Bungoma,ENUM-BGM-02,farm_overlap,error,overlaps FRM-00460 by 90% of the smaller farm
+FRM-00385,Kakamega,ENUM-KKG-03,farm_overlap,error,overlaps FRM-00594 by 87% of the smaller farm
+FRM-00469,Nakuru,ENUM-NKR-03,farm_overlap,error,overlaps FRM-00573 by 86% of the smaller farm
+FRM-00538,Nakuru,ENUM-NKR-01,farm_overlap,error,overlaps FRM-00546 by 84% of the smaller farm
+FRM-00135,Bungoma,ENUM-BGM-01,farm_overlap,error,overlaps FRM-00017 by 88% of the smaller farm
+FRM-00286,Uasin Gishu,ENUM-UGS-02,farm_overlap,error,overlaps FRM-00059 by 92% of the smaller farm
+FRM-00516,Bungoma,ENUM-BGM-01,farm_overlap,error,overlaps FRM-00078 by 86% of the smaller farm
+FRM-00492,Kakamega,ENUM-KKG-02,farm_overlap,error,overlaps FRM-00085 by 61% of the smaller farm
+FRM-00367,Bungoma,ENUM-BGM-03,farm_overlap,error,overlaps FRM-00102 by 87% of the smaller farm
+FRM-00356,Nakuru,ENUM-NKR-03,farm_overlap,error,overlaps FRM-00225 by 57% of the smaller farm
+FRM-00460,Bungoma,ENUM-BGM-02,farm_overlap,error,overlaps FRM-00312 by 90% of the smaller farm
+FRM-00594,Kakamega,ENUM-KKG-02,farm_overlap,error,overlaps FRM-00385 by 87% of the smaller farm
+FRM-00573,Nakuru,ENUM-NKR-01,farm_overlap,error,overlaps FRM-00469 by 86% of the smaller farm
+FRM-00546,Nakuru,ENUM-NKR-01,farm_overlap,error,overlaps FRM-00538 by 84% of the smaller farm
