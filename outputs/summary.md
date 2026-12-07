@@ -1,6 +1,6 @@
 # Data quality summary
 
-**Batch:** weekly batch, seed 202649, run 2026-11-30
+**Batch:** weekly batch, seed 202650, run 2026-12-07
 
 600 farmer registrations and 600 farm boundaries checked against 9 checks. Registration dates are checked against the export date, 2026-06-30.
 **89.3% of records are clean**; 76 issues were found on 64 records. Every issue is listed in `issues.csv`.
@@ -32,27 +32,27 @@
 
 | County | Records | Flagged records | Share flagged | Issues | Errors | Most common issue |
 |:---|---:|---:|---:|---:|---:|:---|
-| Kakamega | 128 | 17 | 13.3% | 21 | 21 | required_fields_missing (4) |
-| Meru | 118 | 12 | 10.2% | 14 | 14 | gps_invalid (3) |
-| Nakuru | 109 | 11 | 10.1% | 11 | 11 | gps_outside_county (3) |
-| Uasin Gishu | 127 | 12 | 9.4% | 14 | 14 | farm_overlap (6) |
-| Bungoma | 117 | 11 | 9.4% | 15 | 15 | farm_overlap (6) |
+| Nakuru | 123 | 16 | 13.0% | 18 | 18 | farm_area_implausible (4) |
+| Bungoma | 119 | 15 | 12.6% | 19 | 19 | farm_overlap (6) |
+| Uasin Gishu | 122 | 14 | 11.5% | 16 | 16 | farm_overlap (4) |
+| Meru | 108 | 10 | 9.3% | 10 | 10 | gps_outside_county (3) |
+| Kakamega | 127 | 8 | 6.3% | 12 | 12 | duplicate_registration (4) |
 | (blank) | 1 | 1 | 100.0% | 1 | 1 | required_fields_missing (1) |
 
 ## Issues by enumerator (top 10 by share flagged)
 
 | Enumerator | Records | Flagged records | Share flagged | Issues | Errors | Most common issue |
 |:---|---:|---:|---:|---:|---:|:---|
-| ENUM-BGM-03 | 27 | 5 | 18.5% | 6 | 6 | farm_overlap (2) |
-| ENUM-MRU-01 | 38 | 6 | 15.8% | 7 | 7 | required_fields_missing (1) |
-| ENUM-NKR-02 | 32 | 5 | 15.6% | 5 | 5 | future_registration_date (1) |
-| ENUM-KKG-01 | 45 | 7 | 15.6% | 10 | 10 | duplicate_registration (3) |
-| ENUM-UGS-01 | 41 | 6 | 14.6% | 7 | 7 | farm_overlap (4) |
-| ENUM-KKG-03 | 45 | 6 | 13.3% | 7 | 7 | required_fields_missing (2) |
-| ENUM-MRU-02 | 40 | 5 | 12.5% | 6 | 6 | gps_invalid (2) |
-| ENUM-NKR-03 | 35 | 4 | 11.4% | 4 | 4 | gps_outside_county (2) |
-| ENUM-KKG-02 | 37 | 3 | 8.1% | 3 | 3 | future_registration_date (1) |
-| ENUM-BGM-01 | 39 | 3 | 7.7% | 5 | 5 | duplicate_registration (2) |
+| ENUM-NKR-03 | 42 | 8 | 19.0% | 9 | 9 | future_registration_date (3) |
+| ENUM-MRU-01 | 34 | 6 | 17.6% | 6 | 6 | required_fields_missing (2) |
+| ENUM-BGM-03 | 38 | 5 | 13.2% | 7 | 7 | farm_overlap (3) |
+| ENUM-BGM-02 | 40 | 5 | 12.5% | 7 | 7 | duplicate_registration (2) |
+| ENUM-BGM-01 | 41 | 5 | 12.2% | 5 | 5 | gps_invalid (2) |
+| ENUM-UGS-02 | 41 | 5 | 12.2% | 5 | 5 | required_fields_missing (1) |
+| ENUM-UGS-03 | 43 | 5 | 11.6% | 6 | 6 | gps_outside_county (2) |
+| ENUM-MRU-03 | 38 | 4 | 10.5% | 4 | 4 | farm_overlap (2) |
+| ENUM-NKR-02 | 38 | 4 | 10.5% | 4 | 4 | polygon_invalid (2) |
+| ENUM-KKG-03 | 41 | 4 | 9.8% | 4 | 4 | gps_invalid (2) |
 
 ## Evaluation against planted errors
 
